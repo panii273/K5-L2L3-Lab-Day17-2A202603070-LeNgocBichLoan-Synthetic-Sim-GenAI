@@ -1,0 +1,422 @@
+[
+ {
+  "prompt": "Dashcam photo, a little schoolchild with a backpack running into the road from behind a big parked bus on the right side, the child is close to the camera, Vietnamese residential street, daytime, realistic.",
+  "negative": "minivan, van, truck, cropped-out bus, empty road, empty sidewalk, no pedestrian, duplicated child, deformed limbs, warped wheels, cartoon, illustration, aerial view, watermark",
+  "seed": 11011,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g1_01.png",
+  "source_candidate": "g1_r6_C_s11011.png",
+  "group": "g1",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "8b51a6423845e1febb3a78f70366ba59660591e42614956a00d8e10e35186494",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, a small child with a backpack stepping out from behind a parked city bus into the road, Vietnamese residential street, daytime, realistic",
+  "negative": "cartoon, illustration, drawing, sketch, deformed limbs, extra limbs, distorted face, adult, duplicated child, van, truck, watermark, text, aerial view",
+  "seed": 30303,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "controlnet": "lllyasviel/control_v11p_sd15_scribble",
+  "controlnet_conditioning_scale": 0.9,
+  "scribble": "scribble_a.png",
+  "layout": "a",
+  "file": "g1_03.png",
+  "source_candidate": "g1_cn_t1_a_s30303.png",
+  "group": "g1",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "d332e7571be8d67915f2aa460003e5e5daf45d95c0525eabf388c5da63a16639",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, a small child with a backpack stepping out from behind a parked city bus into the road, Vietnamese residential street, daytime, realistic",
+  "negative": "cartoon, illustration, drawing, sketch, deformed limbs, extra limbs, distorted face, adult, duplicated child, van, truck, watermark, text, aerial view",
+  "seed": 30404,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "controlnet": "lllyasviel/control_v11p_sd15_scribble",
+  "controlnet_conditioning_scale": 0.9,
+  "scribble": "scribble_a.png",
+  "layout": "a",
+  "file": "g1_04.png",
+  "source_candidate": "g1_cn_t1_a_s30404.png",
+  "group": "g1",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "1394fb7c2a1bf81c9c0a0bb08b4885df3b0bfc310599334c8422e8ee28c9f46b",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, a small child with a backpack stepping out from behind a parked city bus into the road, Vietnamese residential street, daytime, realistic",
+  "negative": "cartoon, illustration, drawing, sketch, deformed limbs, extra limbs, distorted face, adult, duplicated child, van, truck, watermark, text, aerial view",
+  "seed": 31202,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "controlnet": "lllyasviel/control_v11p_sd15_scribble",
+  "controlnet_conditioning_scale": 0.9,
+  "scribble": "scribble_a.png",
+  "layout": "a",
+  "file": "g1_05.png",
+  "source_candidate": "g1_cn_t2_a_s31202.png",
+  "group": "g1",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "f8a0a1906cb691ba3dc0eb0bafca31ffb4f4873e9f5e23def346eb160ad984c6",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing, wet road reflections",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 4410,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g2_01.png",
+  "source_candidate": "g2_v0_s4410.png",
+  "group": "g2",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "2f5211a65a4d8a7989b902756fe3563e208a53a63e9d1397bfc1f2e7da6b8010",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "realistic dashcam photo at night in Saigon, heavy rain, raindrops on windshield, person in raincoat crossing the street at a zebra crossing, headlights reflecting on wet asphalt",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 2601,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g2_02.png",
+  "source_candidate": "g2_v1_s2601.png",
+  "group": "g2",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "4b6fb161b49eaeced1873ac9fd5a4a2ab003e1c139d80c2df74d184c883e8dba",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo at night, heavy rain, a pedestrian with an umbrella crossing the street in front of the car, wet asphalt reflecting headlights, Hanoi street, motorbikes, realistic",
+  "negative": "cartoon, illustration, painting, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, aerial view, top-down view, car interior, empty street",
+  "seed": 40202,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g2_03.png",
+  "source_candidate": "g2_x1_g2a_s40202.png",
+  "group": "g2",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "87d9b66e525b2363e9680e65858aadac514468ca1e430eed2fd49e0963336b14",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo at night, heavy rain, a pedestrian with an umbrella crossing the street in front of the car, wet asphalt reflecting headlights, Hanoi street, motorbikes, realistic",
+  "negative": "cartoon, illustration, painting, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, aerial view, top-down view, car interior, empty street",
+  "seed": 40404,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g2_04.png",
+  "source_candidate": "g2_x1_g2a_s40404.png",
+  "group": "g2",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "6dc59f79b1da511eb8385c827a537e2fe595e503eada0c17a38bfe3cd007893a",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "view through a rainy car windshield at night, people in raincoats crossing a zebra crossing, Vietnamese city street, street lights, wet road, realistic photo",
+  "negative": "cartoon, illustration, painting, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, aerial view, top-down view, car interior, empty street",
+  "seed": 40202,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g2_05.png",
+  "source_candidate": "g2_x1_g2b_s40202.png",
+  "group": "g2",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "dabfd93706fe46e3513d4a8b6d142dcc4078231fa12cf22acb4c9fc271aac5ee",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 2601,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g3_01.png",
+  "source_candidate": "g3_v0_s2601.png",
+  "group": "g3",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "ba6c645df9a7a3d0e3e18db47add8335c234ebb7c4f710c2a58bb530b68aee53",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 4410,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g3_02.png",
+  "source_candidate": "g3_v0_s4410.png",
+  "group": "g3",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "d325c2a0d734433da1138c26f0c3c15a30bda5b442f30a41e1a32dbd5d6b015d",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "realistic dashcam photo, narrow alley in Hanoi old quarter, daytime, cars and motorbikes parked along both sides, pedestrians walking, tube houses, power lines overhead",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 2601,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g3_03.png",
+  "source_candidate": "g3_v1_s2601.png",
+  "group": "g3",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "3f41a73a8570dc1dc5e92be76f8e1b8cde578cfe252ea0f8c2be778f4e488cb9",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "realistic dashcam photo, narrow alley in Hanoi old quarter, daytime, cars and motorbikes parked along both sides, pedestrians walking, tube houses, power lines overhead",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 4410,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g3_04.png",
+  "source_candidate": "g3_v1_s4410.png",
+  "group": "g3",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "e465b0368d5890a411e4213b1213ec40a7ed01bf13c189401f6afe7808678fe9",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "front-facing car camera, small lane in Ho Chi Minh City, sunny day, a parked car and a white van on the side, people walking, shop fronts",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 2601,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g3_05.png",
+  "source_candidate": "g3_v2_s2601.png",
+  "group": "g3",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "c8621cfb7d704f210f05b58426fa5a51911fb7b77c8395ad6c7bf886bd96df36",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, Vietnamese city street at sunset, strong backlight, sun glare directly into the camera, pedestrians crossing, cars and a bus ahead",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 1729,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g4_01.png",
+  "source_candidate": "g4_v2_s1729.png",
+  "group": "g4",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "04b1242e79eb7e61941984ab9f8a77f7df1f8e8ca5568f9e4f342f32762d1333",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, Vietnamese city street at sunset, strong backlight, sun glare directly into the camera, pedestrians crossing, cars and a bus ahead",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 2601,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g4_02.png",
+  "source_candidate": "g4_v2_s2601.png",
+  "group": "g4",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "d4ba32ca771905e317e862099c9db0f3dd129778a2d131498f9b07cf37ea7ea1",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, dense morning fog on a Vietnamese city street, a bus and cars ahead with headlights on, motorbike riders and a pedestrian visible in the fog, realistic",
+  "negative": "cartoon, illustration, painting, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, aerial view, top-down view, car interior, empty street",
+  "seed": 40101,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g4_03.png",
+  "source_candidate": "g4_x1_g4a_s40101.png",
+  "group": "g4",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "c2dc76237b394f776d8306ba09669e8ed8e1c1f76bc9ce43095cf33bd9d8b0e4",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, dense morning fog on a Vietnamese city street, a bus and cars ahead with headlights on, motorbike riders and a pedestrian visible in the fog, realistic",
+  "negative": "cartoon, illustration, painting, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, aerial view, top-down view, car interior, empty street",
+  "seed": 40202,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g4_04.png",
+  "source_candidate": "g4_x1_g4a_s40202.png",
+  "group": "g4",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "d24910c3404808c0373ffd0bb931bdc0241dcc7f1a422e8552da24f342a0dad4",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, dense morning fog on a Vietnamese city street, a bus and cars ahead with headlights on, motorbike riders and a pedestrian visible in the fog, realistic",
+  "negative": "cartoon, illustration, painting, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, aerial view, top-down view, car interior, empty street",
+  "seed": 40404,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g4_05.png",
+  "source_candidate": "g4_x1_g4a_s40404.png",
+  "group": "g4",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "d04e5de58d9909611c9839c03dcc6260f6d649186aed15fecfc923d709e88732",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 2601,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g5_01.png",
+  "source_candidate": "g5_v0_s2601.png",
+  "group": "g5",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "cc8cd3e62a36e0693bd1d0dffa9276fc04ea760648bbefc3e1b96e197c3582d8",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "realistic dashcam photo, Hanoi street at evening rush hour, dense traffic, many motorbike riders, cars and a city bus, pedestrians on the sidewalk, tail lights",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 1729,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g5_02.png",
+  "source_candidate": "g5_v1_s1729.png",
+  "group": "g5",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "d31a515656ee3e2057eb457e388b6cb26c2e503791d86bb5eb02dfd548b5f891",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "realistic dashcam photo, Hanoi street at evening rush hour, dense traffic, many motorbike riders, cars and a city bus, pedestrians on the sidewalk, tail lights",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 4410,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g5_03.png",
+  "source_candidate": "g5_v1_s4410.png",
+  "group": "g5",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "a44e6cd16500e4f46d4fb5fc2ec40ff3bcbc0c4d6dd766151634dce6d810860f",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "front dashcam view, Ho Chi Minh City main road at 5 pm rush hour, crowded with motorbikes, taxis and a public bus, people waiting at a bus stop",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 2601,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g5_04.png",
+  "source_candidate": "g5_v2_s2601.png",
+  "group": "g5",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "3fc7b281baa2af283fe620399996e0f9aab30ea06919c16d901631f683a5f63c",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ },
+ {
+  "prompt": "front dashcam view, Ho Chi Minh City main road at 5 pm rush hour, crowded with motorbikes, taxis and a public bus, people waiting at a bus stop",
+  "negative": "cartoon, illustration, painting, anime, 3d render, deformed body, distorted face, extra limbs, melted vehicle, warped wheels, duplicate objects, text, watermark, logo, aerial view, top-down view, car interior, dashboard visible",
+  "seed": 4410,
+  "steps": 30,
+  "guidance_scale": 7.5,
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "file": "g5_05.png",
+  "source_candidate": "g5_v2_s4410.png",
+  "group": "g5",
+  "size": [
+   768,
+   432
+  ],
+  "sha256": "f299f1af15cc2255b04800631928766936b571d922a446e367e98896bef405fc",
+  "rights_ref": "SD15 (CreativeML OpenRAIL-M)"
+ }
+]
